@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+    <h1>Shape Generator</h1>
+    <div class="radio">
+    <label for="circle"></label><input type="radio" name="shape" value="circle">Circle</label>
+    <label for="square"></label><input type="radio"name="shape" value="square">Square</label>
+    <label for="rectangle"></label><input type="radio" name="shape" value="rectangle">Rectangle</label></div><br>
+    <div class="number">
+        <input type="number" id="number" placeholder="enter-number">
+    </div><br>
+    <button class="button" onclick="generate()">Generate</button>
+    </center>
+    <p id="output"></p> 
+    <script src="app.js"></script>
+</body>
+</html>
